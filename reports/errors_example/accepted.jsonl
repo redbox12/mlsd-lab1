@@ -1,0 +1,2 @@
+{"event_id": "evt-101", "timestamp": "2026-01-01T11:00:00Z", "user_id": 1, "item_id": 2, "event_type": "view"}
+{"event_id": "evt-109", "timestamp": "2026-01-01T09:00:00Z", "user_id": 4, "item_id": 9, "event_type": "purchase"}

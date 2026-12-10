@@ -1,0 +1,109 @@
+{
+  "code_version": {
+    "version": "1.0.0",
+    "git_commit": null
+  },
+  "data": {
+    "generator": "src/generate.py",
+    "n_events": 200000,
+    "error_share_target": 0.1,
+    "seed": 42,
+    "now": "2026-01-01T12:00:00Z",
+    "data_version_sha256": "55f0a2d5b495efbc84327e7111350f2d5ee01b96e1551de8a4ee2b68ad1113b0"
+  },
+  "config": {
+    "max_age_hours": 24
+  },
+  "environment": {
+    "python": "3.13.2",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "cpu_count": 8
+  },
+  "method": {
+    "measured": "чтение файла, проверки, поиск повторов; без записи",
+    "warmup_runs": 1,
+    "runs": 5,
+    "timer": "time.perf_counter",
+    "memory": "tracemalloc, только множество event_id"
+  },
+  "units": {
+    "runs_sec": "секунды",
+    "events_per_sec_median": "событий в секунду",
+    "seen_memory_bytes": "байты"
+  },
+  "quality": {
+    "processed": 200000,
+    "accepted": 180091,
+    "quarantined": 19909,
+    "rejected_share": 0.0995,
+    "error_counts": {
+      "schema": 7573,
+      "range": 5100,
+      "uniqueness": 2306,
+      "freshness": 4930
+    },
+    "error_shares": {
+      "schema": 0.0379,
+      "range": 0.0255,
+      "uniqueness": 0.0115,
+      "freshness": 0.0246
+    }
+  },
+  "experiment": {
+    "factor": "способ хранения увиденных event_id",
+    "baseline": "set: множество строк",
+    "variant": "hash: множество хешей строк",
+    "hypothesis": "hash снизит память на 20% и больше, скорость не хуже 5%",
+    "must_not_degrade": [
+      "accepted",
+      "quarantined",
+      "median_sec"
+    ],
+    "results": {
+      "set": {
+        "runs_sec": [
+          2.6578,
+          3.0061,
+          2.6953,
+          4.4439,
+          2.6822
+        ],
+        "median_sec": 2.6953,
+        "min_sec": 2.6578,
+        "max_sec": 4.4439,
+        "events_per_sec_median": 74203,
+        "seen_keys": 195003,
+        "seen_memory_bytes": 18724306,
+        "seen_memory_mb": 17.86,
+        "accepted": 180091,
+        "quarantined": 19909
+      },
+      "hash": {
+        "runs_sec": [
+          2.5083,
+          2.6817,
+          2.4113,
+          2.4459,
+          2.5677
+        ],
+        "median_sec": 2.5083,
+        "min_sec": 2.4113,
+        "max_sec": 2.6817,
+        "events_per_sec_median": 79735,
+        "seen_keys": 195003,
+        "seen_memory_bytes": 15311695,
+        "seen_memory_mb": 14.6,
+        "accepted": 180091,
+        "quarantined": 19909
+      }
+    },
+    "comparison": {
+      "same_result": true,
+      "memory_gain_share": 0.1823,
+      "median_time_change_share": -0.0694,
+      "choice_by_rule": "set"
+    }
+  }
+}

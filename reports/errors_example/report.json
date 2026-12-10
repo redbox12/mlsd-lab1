@@ -1,0 +1,18 @@
+{
+  "processed": 9,
+  "accepted": 2,
+  "quarantined": 7,
+  "rejected_share": 0.7778,
+  "error_counts": {
+    "schema": 5,
+    "range": 2,
+    "uniqueness": 0,
+    "freshness": 1
+  },
+  "error_shares": {
+    "schema": 0.5556,
+    "range": 0.2222,
+    "uniqueness": 0.0,
+    "freshness": 0.1111
+  }
+}

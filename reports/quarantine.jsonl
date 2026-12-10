@@ -1,0 +1,3 @@
+{"event": {"event_id": "evt-001", "timestamp": "2026-01-01T11:55:00Z", "user_id": 17, "item_id": 42, "event_type": "click"}, "reasons": ["uniqueness:duplicate_event_id"]}
+{"event": {"event_id": "evt-003", "timestamp": "2026-01-01T09:00:00Z", "user_id": 0, "item_id": 42, "event_type": "view"}, "reasons": ["range:user_id"]}
+{"event": {"event_id": "evt-004", "timestamp": "2025-12-30T09:00:00Z", "user_id": 8, "item_id": 3, "event_type": "purchase"}, "reasons": ["freshness:too_old"]}

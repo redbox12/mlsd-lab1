@@ -1,0 +1,9 @@
+{"event_id": "evt-101", "timestamp": "2026-01-01T11:00:00Z", "user_id": 1, "item_id": 2, "event_type": "view"}
+{"event_id": "evt-102", "timestamp": "2026-01-01T11:00:00Z", "user_id": 1
+{"event_id": "evt-103", "user_id": 1, "item_id": 2, "event_type": "click"}
+{"event_id": "evt-104", "timestamp": "вчера", "user_id": 1, "item_id": 2, "event_type": "click"}
+{"event_id": "evt-105", "timestamp": "2026-01-01T13:00:00Z", "user_id": 1, "item_id": 2, "event_type": "click"}
+{"event_id": "evt-106", "timestamp": "2026-01-01T11:00:00", "user_id": 1, "item_id": 2, "event_type": "click"}
+{"event_id": "evt-107", "timestamp": "2026-01-01T11:00:00Z", "user_id": 1, "item_id": 2, "event_type": "like"}
+{"event_id": "evt-108", "timestamp": "2026-01-01T11:00:00Z", "user_id": -3, "item_id": "2", "event_type": "view"}
+{"event_id": "evt-109", "timestamp": "2026-01-01T12:00:00+03:00", "user_id": 4, "item_id": 9, "event_type": "purchase"}

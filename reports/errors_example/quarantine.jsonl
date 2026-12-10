@@ -1,0 +1,7 @@
+{"raw": "{\"event_id\": \"evt-102\", \"timestamp\": \"2026-01-01T11:00:00Z\", \"user_id\": 1", "reasons": ["schema:invalid_json"]}
+{"event": {"event_id": "evt-103", "user_id": 1, "item_id": 2, "event_type": "click"}, "reasons": ["schema:timestamp_missing"]}
+{"event": {"event_id": "evt-104", "timestamp": "вчера", "user_id": 1, "item_id": 2, "event_type": "click"}, "reasons": ["schema:timestamp_invalid"]}
+{"event": {"event_id": "evt-105", "timestamp": "2026-01-01T13:00:00Z", "user_id": 1, "item_id": 2, "event_type": "click"}, "reasons": ["freshness:future"]}
+{"event": {"event_id": "evt-106", "timestamp": "2026-01-01T11:00:00", "user_id": 1, "item_id": 2, "event_type": "click"}, "reasons": ["schema:timestamp_no_timezone"]}
+{"event": {"event_id": "evt-107", "timestamp": "2026-01-01T11:00:00Z", "user_id": 1, "item_id": 2, "event_type": "like"}, "reasons": ["range:event_type"]}
+{"event": {"event_id": "evt-108", "timestamp": "2026-01-01T11:00:00Z", "user_id": -3, "item_id": "2", "event_type": "view"}, "reasons": ["range:user_id", "schema:item_id_type"]}

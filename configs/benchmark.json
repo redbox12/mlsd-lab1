@@ -1,0 +1,9 @@
+{
+  "n_events": 200000,
+  "error_share": 0.1,
+  "seed": 42,
+  "now": "2026-01-01T12:00:00Z",
+  "warmup_runs": 1,
+  "runs": 5,
+  "data_path": "data/generated/bench.jsonl"
+}
